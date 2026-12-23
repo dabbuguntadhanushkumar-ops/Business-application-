@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Detail &amp; EMI — EstateBridge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d8d2c175bd53ce55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#C9A227',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#001028',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2544',
+        'light-on-primary-container': '#798DB1',
+        'light-secondary': '#755B00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED255',
+        'light-on-secondary-container': '#735A00',
+        'light-tertiary': '#1C0C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3A1E00',
+        'light-on-tertiary-container': '#AF8359',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FBF9FC',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#303033',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B3C7EE',
+        'dark-primary': '#B3C7EE',
+        'dark-on-primary': '#1C3150',
+        'dark-primary-container': '#0F2544',
+        'dark-on-primary-container': '#798DB1',
+        'dark-secondary': '#ECC246',
+        'dark-on-secondary': '#3D2E00',
+        'dark-secondary-container': '#B18C09',
+        'dark-on-secondary-container': '#2F2300',
+        'dark-tertiary': '#EFBD8F',
+        'dark-on-tertiary': '#482907',
+        'dark-tertiary-container': '#3A1E00',
+        'dark-on-tertiary-container': '#AF8359',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#39393C',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F1F22',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#303033',
+        'dark-inverse-primary': '#4B5F81',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Zilla Slab"', 'sans-serif'],
+        'headline': ['"Zilla Slab"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto pb-28">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin py-gutter-md flex items-center justify-between bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <button type="button" aria-label="Back" class="inline-flex items-center gap-1 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        <span>Back</span>
+      </button>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" aria-label="Save property" class="w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">bookmark_border</span>
+        </button>
+        <button id="theme-toggle" type="button" aria-label="Toggle theme" class="w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">dark_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex flex-col gap-gutter-md">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1U5zqejSqsxfRcgIuu0kSym_rhUvsfhUcLq5DJxaKVrlPYOkcdu3DwBxsrVQ6axYFkuQSMYnwGTiJI1KWoI1OcBdeFSkqJ1IkvkxpXCl7Hkzs9JV2HOXsRIxiWe5VPWxqeosD54Fqpdjg3rctQZqkzii8TuL0YwEK4t2jEbDq700Pr0621aaVdoYyUTFC60_HU00o5-0W2xAntdkOh42zoMELsyG7LAsOetnfC5ssGkw2_LfJpTkI0Yd0LPROgvQe" alt="4 BHK Independent Villa" class="w-full h-56 object-cover" data-stitch-original-src="559b4d0feed2fcf4===../../images/seller_villa_hyderabad.jpg">
+
+      <div class="px-page-margin flex flex-col gap-gutter-md">
+        <!-- Title & Price -->
+        <div class="flex flex-col gap-1">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-headline-md text-light-primary-container dark:text-dark-primary tabular-nums">₹3.80 Cr</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Negotiable</span>
+          </div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">4 BHK Independent Villa, Tellapur</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Approx. Zone: Tellapur ORR Belt, Hyderabad • RERA: P02400005129</p>
+        </div>
+
+        <!-- Verification Badge (shows what was checked without exposing seller docs) -->
+        <section class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-gold p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-gold">verified_user</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">EstateBridge Verified Checklist</h2>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-xs pt-1 font-label text-label-sm text-success">
+            <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">check</span>Sale Deed Checked</span>
+            <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">check</span>15-Yr EC Verified</span>
+            <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">check</span>Tax Receipts Clear</span>
+            <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">check</span>Physical Inspection</span>
+          </div>
+        </section>
+
+        <!-- Key Specs & Price Breakdown -->
+        <section class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md grid grid-cols-3 gap-gutter-sm text-center">
+          <div>
+            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Built-up</p>
+            <p class="font-title text-title-md tabular-nums">3,950 sq ft</p>
+          </div>
+          <div>
+            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Facing</p>
+            <p class="font-title text-title-md">East</p>
+          </div>
+          <div>
+            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Road</p>
+            <p class="font-title text-title-md tabular-nums">40 ft</p>
+          </div>
+        </section>
+
+        <!-- Interactive EMI Calculator -->
+        <section class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">EMI Calculator</h2>
+            <span id="emi-output" class="font-mono text-title-md text-light-primary-container dark:text-dark-primary tabular-nums">₹2,60,420 / mo</span>
+          </div>
+          <label class="flex flex-col gap-1">
+            <div class="flex justify-between font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span>Loan Tenure</span>
+              <span id="tenure-label">20 Years @ 8.5%</span>
+            </div>
+            <input id="tenure-slider" type="range" min="5" max="30" value="20" class="w-full accent-light-primary-container">
+          </label>
+        </section>
+      </div>
+    </main>
+
+    <!-- Sticky Action Dock (All contact routed to Company Staff) -->
+    <footer class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-3 grid grid-cols-3 gap-gutter-sm">
+      <button type="button" class="py-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-primary-container dark:text-dark-primary">Enquire</button>
+      <button type="button" class="py-2.5 rounded border border-light-primary-container text-light-primary-container dark:text-dark-primary font-label text-label-sm">Book Visit</button>
+      <button type="button" class="py-2.5 rounded bg-light-primary-container text-light-on-primary font-label text-label-sm">Make Offer</button>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+    const slider = document.getElementById('tenure-slider');
+    const label = document.getElementById('tenure-label');
+    const output = document.getElementById('emi-output');
+    slider.addEventListener('input', () => {
+      const yrs = Number(slider.value);
+      label.textContent = yrs + ' Years @ 8.5%';
+      const P = 30000000;
+      const r = 0.085 / 12;
+      const n = yrs * 12;
+      const emi = Math.round((P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1));
+      output.textContent = '₹' + emi.toLocaleString('en-IN') + ' / mo';
+    });
+  </script>
+
+
+</body></html>

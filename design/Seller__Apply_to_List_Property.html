@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply to List Property — EstateBridge</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d8d2c175bd53ce55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#C9A227',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#001028',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2544',
+        'light-on-primary-container': '#798DB1',
+        'light-secondary': '#755B00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED255',
+        'light-on-secondary-container': '#735A00',
+        'light-tertiary': '#1C0C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3A1E00',
+        'light-on-tertiary-container': '#AF8359',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FBF9FC',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#303033',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B3C7EE',
+        'dark-primary': '#B3C7EE',
+        'dark-on-primary': '#1C3150',
+        'dark-primary-container': '#0F2544',
+        'dark-on-primary-container': '#798DB1',
+        'dark-secondary': '#ECC246',
+        'dark-on-secondary': '#3D2E00',
+        'dark-secondary-container': '#B18C09',
+        'dark-on-secondary-container': '#2F2300',
+        'dark-tertiary': '#EFBD8F',
+        'dark-on-tertiary': '#482907',
+        'dark-tertiary-container': '#3A1E00',
+        'dark-on-tertiary-container': '#AF8359',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#39393C',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F1F22',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#303033',
+        'dark-inverse-primary': '#4B5F81',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Zilla Slab"', 'sans-serif'],
+        'headline': ['"Zilla Slab"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto pb-24">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+      <div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">List Property</h1>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Published only after Owner verification</p>
+      </div>
+      <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[20px]">dark_mode</span>
+      </button>
+    </header>
+
+    <!-- 3-Step Interactive Stepper -->
+    <div class="px-page-margin pt-gutter-md">
+      <div role="tablist" aria-label="Application steps" class="grid grid-cols-3 gap-gutter-xs p-1 rounded bg-light-surface-container dark:bg-dark-surface-container">
+        <button type="button" data-step="1" class="step-tab py-2 px-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-primary-container dark:text-dark-primary font-label text-label-sm">1. Details</button>
+        <button type="button" data-step="2" class="step-tab py-2 px-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">2. Documents</button>
+        <button type="button" data-step="3" class="step-tab py-2 px-2 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">3. Agreement</button>
+      </div>
+    </div>
+
+    <main class="px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+      <!-- STEP 1: Property & Price -->
+      <section id="panel-step-1" class="flex flex-col gap-gutter-md">
+        <div class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Property Type</span>
+            <select class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface">
+              <option selected>Residential Plot</option>
+              <option>Agricultural Land</option>
+              <option>Commercial Land</option>
+              <option>Flat / Apartment</option>
+              <option>Villa</option>
+              <option>Independent House</option>
+              <option>Commercial Building</option>
+            </select>
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Area</span>
+              <input type="number" value="2400" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Unit</span>
+              <select class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option selected>sq ft</option>
+                <option>sq yd</option>
+                <option>acre</option>
+                <option>cent</option>
+                <option>gunta</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Expected Price (INR)</span>
+            <div class="flex items-center gap-gutter-sm">
+              <input type="text" value="₹1,45,00,000" class="flex-1 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">
+              <label class="inline-flex items-center gap-1.5 text-label-sm font-label text-light-on-surface dark:text-dark-on-surface">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary-container">
+                <span>Negotiable</span>
+              </label>
+            </div>
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Facing</span>
+              <select class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface">
+                <option selected>East</option>
+                <option>North</option>
+                <option>West</option>
+                <option>South</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Road Width (ft)</span>
+              <input type="number" value="40" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-3 py-2.5 font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface">
+            </label>
+          </div>
+
+          <!-- Exact Location (Private) -->
+          <div class="rounded bg-light-surface-container-low dark:bg-dark-surface-container p-3 flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary-container dark:text-dark-primary">pin_drop</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Map Pin &amp; Exact Address</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Plot 42, Sarjapur Road (Hidden until visit)</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-success">check_circle</span>
+          </div>
+
+          <button type="button" onclick="goStep(2)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-3 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Continue to Private Documents</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 2: Private Documents -->
+      <section id="panel-step-2" hidden class="flex flex-col gap-gutter-md">
+        <div class="rounded-md bg-light-secondary-container/40 dark:bg-dark-secondary-container/20 border border-gold p-3 flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary">lock</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">Stored in private encrypted storage. Never visible to buyers.</span>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Sale Deed</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-success">sale_deed_2021.pdf uploaded</p>
+            </div>
+            <span class="material-symbols-outlined text-success">check_circle</span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Encumbrance Certificate (EC)</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-success">ec_15yrs.pdf uploaded</p>
+            </div>
+            <span class="material-symbols-outlined text-success">check_circle</span>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Tax Receipts &amp; Approved Plan</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">PDF or clear photo</p>
+            </div>
+            <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-primary-container dark:text-dark-primary">Upload</button>
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Owner ID Proof</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-success">aadhaar_masked.pdf uploaded</p>
+            </div>
+            <span class="material-symbols-outlined text-success">check_circle</span>
+          </div>
+        </div>
+
+        <button type="button" onclick="goStep(3)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-3 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Review Commission Agreement</span>
+        </button>
+      </section>
+
+      <!-- STEP 3: Commission Agreement & Submit -->
+      <section id="panel-step-3" hidden class="flex flex-col gap-gutter-md">
+        <div class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Commission Agreement</h2>
+            <span class="font-mono text-mono-md text-light-primary-container dark:text-dark-primary font-bold">2.0% Fee</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            EstateBridge acts as your exclusive brokerage intermediary, handling buyer screening, site visits, offer negotiation, and closing coordination. Commission is payable only upon successful closing. Any post-approval edit, price change, pause, or withdrawal requires Owner review.
+          </p>
+          <label class="flex items-start gap-gutter-sm cursor-pointer">
+            <input type="checkbox" checked class="mt-0.5 rounded border-light-outline-variant text-light-primary-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">
+              I accept the 2.0% commission agreement and Seller Terms &amp; Conditions.
+            </span>
+          </label>
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-3 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Submit Application for Review</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Seller Bottom Tab Bar -->
+    <nav aria-label="Seller navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5 py-2 px-1">
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">apartment</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Properties</span>
+      </a>
+      <a href="#" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary-container dark:text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">add_circle</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Apply</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">local_offer</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Offers</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">notifications</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Updates</span>
+      </a>
+      <a href="#" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+    function goStep(step) {
+      [1, 2, 3].forEach(i => {
+        document.getElementById('panel-step-' + i).hidden = (i !== step);
+      });
+      document.querySelectorAll('.step-tab').forEach(btn => {
+        const active = Number(btn.dataset.step) === step;
+        btn.classList.toggle('bg-light-surface-container-lowest', active);
+        btn.classList.toggle('dark:bg-dark-surface-container-high', active);
+        btn.classList.toggle('text-light-primary-container', active);
+        btn.classList.toggle('dark:text-dark-primary', active);
+        btn.classList.toggle('text-light-on-surface-variant', !active);
+      });
+    }
+    document.querySelectorAll('.step-tab').forEach(btn => {
+      btn.addEventListener('click', () => goStep(Number(btn.dataset.step)));
+    });
+  </script>
+
+
+</body></html>
